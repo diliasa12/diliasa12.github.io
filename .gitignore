@@ -1,0 +1,5 @@
+.claude/
+# Source files: the page uses the trimmed .webp versions and the cut-out portrait
+assets/profile.jpg
+assets/*.png
+!assets/portrait-dithered.png

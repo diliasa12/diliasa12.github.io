@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muhammad Assya Dili, software engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Muhammad Assya Dili, a software engineer in Jakarta who builds backends with Node.js, TypeScript and PostgreSQL."
+    />
+    <meta name="theme-color" content="#FFFFFF" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='1.5' width='29' height='29' rx='14.5' fill='%23fff' stroke='%23000' stroke-width='3'/%3E%3Cpath d='M12 9h4a7 7 0 0 1 0 14h-4z' fill='none' stroke='%23000' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Martian+Mono:wght@400&family=Nanum+Pen+Script&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+      <div class="bar" aria-hidden="true"></div>
+      <div class="top-inner">
+        <nav class="nav" aria-label="Main">
+          <a href="#home" aria-current="true">Home</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button
+          class="menu-button"
+          type="button"
+          aria-haspopup="dialog"
+          data-open="menu"
+        >
+          Menu
+        </button>
+        <a
+          class="cv"
+          href="assets/muhammad-assya-dili-cv.pdf"
+          target="_blank"
+          rel="noopener"
+          aria-label="Open CV, PDF in a new tab"
+        >
+          <span class="cv-icon">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path
+                d="M9.5 1.75H4A1.25 1.25 0 0 0 2.75 3v10A1.25 1.25 0 0 0 4 14.25h8A1.25 1.25 0 0 0 13.25 13V5.5zM9.5 1.75V5.5h3.75"
+              />
+            </svg>
+          </span>
+          <span class="cv-label">CV</span>
+        </a>
+      </div>
+    </header>
+
+    <div class="page">
+      <main id="main">
+        <!-- Home -->
+        <section class="hero" id="home" data-spy>
+          <p class="note">
+            <svg viewBox="0 0 70 62" width="70" height="62" aria-hidden="true">
+              <path d="M4 56C30 58 56 44 60 8M50 18 60.5 6 67 20" />
+            </svg>
+            <span>Two pages, quick read</span>
+          </p>
+
+          <h1 class="headline">
+            I build software. <span class="quiet">You won’t see them.</span>
+          </h1>
+          <p class="lede">
+            Muhammad Assya Dili, a software engineer in Jakarta and a computer
+            science student at UPN Veteran Jakarta.
+          </p>
+
+          <div class="stage">
+            <div class="snippets" aria-hidden="true">
+              <code style="--x: -33%; --y: 14%">roleMiddleware("admin")</code>
+              <code style="--x: -21%; --y: 47%">201 Created</code>
+              <code style="--x: -36%; --y: 78%">SELECT * FROM bookings</code>
+              <code style="--x: 104%; --y: 22%">docker compose up -d</code>
+              <code style="--x: 107%; --y: 54%">429 Too Many Requests</code>
+              <code style="--x: 104%; --y: 84%">npm run dev</code>
+            </div>
+            <div class="portrait">
+              <!-- portrait.webp is profile.jpg cut out from its background; the script dithers it.
+                   portrait-dithered.png is the finished result, shown when the script can't (e.g. opened from disk). -->
+              <img
+                src="assets/portrait-dithered.png"
+                width="400"
+                height="420"
+                alt="Black and white dithered portrait of Dili, smiling, in a dark blazer and white shirt"
+                fetchpriority="high"
+              />
+              <canvas
+                data-photo="assets/portrait.webp"
+                aria-hidden="true"
+              ></canvas>
+              <p class="hello">
+                Hi, I’m Dili <span aria-hidden="true">👋</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" data-spy>
+          <h2 class="section-title">
+            Get to know my experience!
+            <span class="quiet">It’s still compiling.</span>
+          </h2>
+
+          <ol class="timeline">
+            <li>
+              <p class="when">Aug 2024 to now</p>
+              <h3>Computer science student</h3>
+              <p class="where">UPN Veteran Jakarta</p>
+              <p>
+                Data structures, object-oriented programming and
+                service-oriented architecture.
+              </p>
+            </li>
+            <li>
+              <p class="when">Feb 2026 to July 2026</p>
+              <h3>Back-end engineer</h3>
+              <p class="where">Veteran Tech</p>
+              <p>
+                Joined as a backend developer in February and built capstone
+                rooms and the mentee dashboard for Dignition.
+              </p>
+            </li>
+            <li>
+              <p class="when">Aug 2026 to now</p>
+              <h3>AI full-stack developer cohort</h3>
+              <p class="where">Asah led by Dicoding</p>
+              <p>Finished 12 courses. Now working on my capstone project.</p>
+            </li>
+            <li>
+              <p class="when">Sep 2026 to Nov 2026</p>
+              <h3>Head of event division</h3>
+              <p class="where">OPERA, Veteran Tech recruitment</p>
+              <p>
+                Run the event committee and the rundown for a program with more
+                than 350 applicants.
+              </p>
+            </li>
+            <li>
+              <p class="when">Sep 2026 to Dec 2026</p>
+              <h3>Backend Intermediate mentee</h3>
+              <p class="where">Veteran Tech</p>
+              <p>
+                Learned the system design, then came back to work on the real
+                thing.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" data-spy>
+          <h2 class="section-title">
+            What I’ve built! <span class="quiet">Mostly behind a gateway.</span>
+          </h2>
+
+          <ul class="cards">
+            <li class="card">
+              <div class="media">
+                <span class="pill pill--sticker">Learning platform</span>
+                <img
+                  src="assets/dignition.webp"
+                  width="960"
+                  height="358"
+                  alt="Dignition on a desktop and a laptop: the study club page and the home page"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>
+                  <button
+                    type="button"
+                    class="card-open"
+                    aria-haspopup="dialog"
+                    data-open="p-dignition"
+                  >
+                    Dignition
+                  </button>
+                </h3>
+                <p>
+                  Backend for a learning platform, from capstone rooms to mentee
+                  dashboards.
+                </p>
+              </div>
+            </li>
+
+            <li class="card">
+              <div class="media">
+                <span class="pill pill--sticker">IoT and ML</span>
+                <img
+                  src="assets/roommonitoring.webp"
+                  width="960"
+                  height="358"
+                  alt="The smart city platform repository and its system architecture diagram"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>
+                  <button
+                    type="button"
+                    class="card-open"
+                    aria-haspopup="dialog"
+                    data-open="p-room"
+                  >
+                    Room comfort monitoring
+                  </button>
+                </h3>
+                <p>
+                  Reads room sensors, runs three ML models and switches devices
+                  on its own.
+                </p>
+              </div>
+            </li>
+
+            <li class="card">
+              <div class="media">
+                <span class="pill pill--sticker">Microservices</span>
+                <img
+                  src="assets/sports.webp"
+                  width="960"
+                  height="358"
+                  alt="The sports field booking repository open on a laptop"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>
+                  <button
+                    type="button"
+                    class="card-open"
+                    aria-haspopup="dialog"
+                    data-open="p-sports"
+                  >
+                    Sports field booking
+                  </button>
+                </h3>
+                <p>
+                  One gateway in front of three services for accounts, fields
+                  and bookings.
+                </p>
+              </div>
+            </li>
+
+            <li class="card">
+              <div class="media">
+                <span class="pill pill--sticker">REST API</span>
+                <img
+                  src="assets/dailymind.webp"
+                  width="960"
+                  height="358"
+                  alt="DailyMind on a desktop and a laptop: the API docs and the landing page"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>
+                  <button
+                    type="button"
+                    class="card-open"
+                    aria-haspopup="dialog"
+                    data-open="p-dailymind"
+                  >
+                    DailyMind
+                  </button>
+                </h3>
+                <p>
+                  Backend for a self-tracking app: moods, journals, to-dos and
+                  pomodoro sessions.
+                </p>
+              </div>
+            </li>
+
+            <li class="card">
+              <div class="media">
+                <span class="pill pill--sticker">Machine learning</span>
+                <img
+                  src="assets/karies.webp"
+                  width="960"
+                  height="358"
+                  alt="The caries detection page on a laptop and a phone, with five tooth photos ready to analyze"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-text">
+                <h3>
+                  <button
+                    type="button"
+                    class="card-open"
+                    aria-haspopup="dialog"
+                    data-open="p-karies"
+                  >
+                    Caries detection
+                  </button>
+                </h3>
+                <p>
+                  Upload photos of your teeth and a YOLO model marks where it
+                  sees caries.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" data-spy>
+          <h2 class="headline">
+            Need a software? <span class="quiet">I’m one email away.</span>
+          </h2>
+          <div class="email">
+            <a href="mailto:dilimuhammaddd@gmail.com"
+              >dilimuhammaddd@gmail.com</a
+            >
+            <button
+              class="btn-primary"
+              type="button"
+              data-copy="dilimuhammaddd@gmail.com"
+            >
+              Copy
+            </button>
+          </div>
+          <p class="sr-only" aria-live="polite" data-copy-status></p>
+          <p class="links">
+            <a
+              class="btn-secondary"
+              href="https://github.com/diliasa12"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+            <a
+              class="btn-secondary"
+              href="https://www.linkedin.com/in/muhammad-assya-dili/"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile menu -->
+    <dialog class="sheet" id="menu" aria-label="Menu">
+      <nav aria-label="Menu">
+        <a href="#home">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn-secondary" type="button" data-close>Close</button>
+    </dialog>
+
+    <!-- Project details -->
+    <dialog class="detail" id="p-dignition" aria-labelledby="t-dignition">
+      <h2 id="t-dignition">Dignition</h2>
+      <p>
+        Veteran Tech’s learning platform, with study clubs and shared capstone
+        projects. I work on its backend.
+      </p>
+      <ul>
+        <li>
+          Capstone rooms merge several study clubs into one, which cut mentors’
+          manual room management by up to 20%.
+        </li>
+        <li>
+          The mentee dashboard returns clubs, assignments, quizzes and
+          announcements in a single request.
+        </li>
+        <li>
+          Every new endpoint I added is covered by tests and documented with
+          OpenAPI.
+        </li>
+      </ul>
+      <p class="stack">TypeScript, Hono, Drizzle ORM, Zod, PostgreSQL</p>
+      <div class="actions">
+        <a
+          class="btn-primary"
+          href="https://dignition.veterantech.id/"
+          target="_blank"
+          rel="noopener"
+          >Open Dignition</a
+        ><button class="btn-secondary" type="button" data-close>Close</button>
+      </div>
+    </dialog>
+
+    <dialog class="detail" id="p-room" aria-labelledby="t-room">
+      <h2 id="t-room">Room comfort monitoring</h2>
+      <p>
+        Sensors report how a room feels, models decide what that means, and the
+        room reacts without anyone pressing a switch.
+      </p>
+      <ul>
+        <li>
+          Each reading goes through RabbitMQ to three models: comfort, busy
+          hours and anomalies.
+        </li>
+        <li>
+          The result triggers relays and LEDs in the room through a closed loop.
+        </li>
+        <li>
+          Nine containers run on Kubernetes, all reachable only through the
+          gateway.
+        </li>
+        <li>
+          Students get a seat suggestion weighted 50% on isolation, 30% on
+          position and 20% on popularity.
+        </li>
+      </ul>
+      <p class="stack">
+        Node.js, Laravel, FastAPI, RabbitMQ, MySQL, Docker, Kubernetes
+      </p>
+      <div class="actions">
+        <a
+          class="btn-primary"
+          href="https://github.com/diliasa12/smart-city-platform"
+          target="_blank"
+          rel="noopener"
+          >View code</a
+        ><button class="btn-secondary" type="button" data-close>Close</button>
+      </div>
+    </dialog>
+
+    <dialog class="detail" id="p-sports" aria-labelledby="t-sports">
+      <h2 id="t-sports">Sports field booking</h2>
+      <p>
+        A booking system split into three services that can only be reached
+        through one gateway.
+      </p>
+      <ul>
+        <li>
+          A shared secret blocks any request that tries to skip the gateway.
+        </li>
+        <li>
+          Access and refresh tokens rotate, and a blacklist revokes them
+          instantly.
+        </li>
+        <li>The gateway limits each client to 60 requests a minute.</li>
+      </ul>
+      <p class="stack">Node.js, Express, Laravel, MySQL</p>
+      <div class="actions">
+        <a
+          class="btn-primary"
+          href="https://github.com/diliasa12/uts-pplos-b-2410511078"
+          target="_blank"
+          rel="noopener"
+          >View code</a
+        ><button class="btn-secondary" type="button" data-close>Close</button>
+      </div>
+    </dialog>
+
+    <dialog class="detail" id="p-dailymind" aria-labelledby="t-dailymind">
+      <h2 id="t-dailymind">DailyMind</h2>
+      <p>
+        A team project: one place to log your mood, write a journal, keep a
+        to-do list and run pomodoro sessions. I built the backend.
+      </p>
+      <ul>
+        <li>
+          Sign-in with email or Google, plus a password reset sent by email.
+        </li>
+        <li>
+          Admins have their own routes to answer feedback and keep a list of
+          banned words.
+        </li>
+        <li>
+          Journals shared on the public timeline have banned words starred out
+          before they are sent.
+        </li>
+        <li>
+          Every route is validated with Zod and documented in OpenAPI, with a
+          Swagger page.
+        </li>
+      </ul>
+      <p class="stack">
+        TypeScript, Bun, Hono, Better Auth, Drizzle ORM, Zod, PostgreSQL
+      </p>
+      <div class="actions">
+        <a
+          class="btn-primary"
+          href="https://frontend-dailymind.vercel.app"
+          target="_blank"
+          rel="noopener"
+          >Open DailyMind</a
+        ><a
+          class="btn-secondary"
+          href="https://github.com/diliasa12/be-dailymind"
+          target="_blank"
+          rel="noopener"
+          >View code</a
+        ><button class="btn-secondary" type="button" data-close>Close</button>
+      </div>
+    </dialog>
+
+    <dialog class="detail" id="p-karies" aria-labelledby="t-karies">
+      <h2 id="t-karies">Caries detection</h2>
+      <p>
+        A web app that looks for dental caries in photos of your teeth, using a
+        machine learning model.
+      </p>
+      <ul>
+        <li>
+          Takes up to five photos at once: front, left, right, upper and lower
+          teeth.
+        </li>
+        <li>
+          A YOLO model marks each spot it suspects and returns the photo with
+          boxes and confidence scores.
+        </li>
+        <li>
+          Upper and lower photos go through a quality check first. Ones that are
+          too dark or blurry are turned back with a tip for retaking them.
+        </li>
+        <li>The page reads in Indonesian or English.</li>
+      </ul>
+      <p class="stack">
+        Python, FastAPI, YOLO (Ultralytics), OpenCV, Docker, React, Tailwind CSS
+      </p>
+      <div class="actions">
+        <a
+          class="btn-primary"
+          href="https://deteksi-karies-gigi.vercel.app"
+          target="_blank"
+          rel="noopener"
+          >Open the app</a
+        ><a
+          class="btn-secondary"
+          href="https://github.com/diliasa12/karies-be"
+          target="_blank"
+          rel="noopener"
+          >View code</a
+        ><button class="btn-secondary" type="button" data-close>Close</button>
+      </div>
+    </dialog>
+  </body>
+</html>
